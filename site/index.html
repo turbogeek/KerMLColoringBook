@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The KerML Coloring Book</title>
+<meta name="description" content="A treasure hunt through the Kernel Modeling Language. Every model from the book, ready to download and check.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="vine">
+<header class="hero">
+  <div class="hero-text">
+    <p class="kicker">Color it. Model it. Validate it.</p>
+    <h1>The KerML<br>Coloring Book</h1>
+    <p class="lede">A treasure hunt through the Kernel Modeling Language in 17 stops, plus a bonus one. Colonel Kernel and his team cross the Swamp Republic, Type Country, the River of Time, Namespace Town and six library islands to win the golden tablet. Each stop wins a gold card. At the bonus stop you build a language of your own, the way SysML v2 is built on KerML. Every model in the book is here for you to run.</p>
+    <p class="actions">
+      <a class="button" href="downloads/KerMLColoringBook-models.zip" download>Download all the models (.zip)</a>
+      <a class="button ghost" href="https://github.com/turbogeek/KerMLColoringBook">Browse them on GitHub</a>
+    </p>
+    <p class="small" id="version"></p>
+  </div>
+  <img class="cover" src="img/cover.png" alt="The book's cover: Colonel Kernel, Bob, Alice, Keeper Polly, Loretta and Baron Heronimus standing by a lighthouse, under the golden tablet's numbered card slots." width="380">
+</header>
+
+<section id="cast">
+  <h2>Meet the crew</h2>
+  <p class="section-lede">Line art first, so you can color them in. They are the same on every page of the book.</p>
+  <div class="cast">
+    <figure>
+      <img src="img/cast/colonel.png" alt="Colonel Kernel, a frog in uniform with a cap and goggles, pointing up." loading="lazy">
+      <figcaption><b>Colonel Kernel</b> A wise frog and a colonel in the Swamp Republic's amphibian reserves. No relation to any other famous frog. His epaulets say <code>::</code>, because he leads the way into KerML. Loves pickleball.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/loretta.png" alt="Loretta, a smiling computer screen with a bow." loading="lazy">
+      <figcaption><b>Loretta</b> The Colonel's girlfriend, a sarcastic AI who plays the validator. If your model is wrong, she will tell you, with the line number.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/bob.png" alt="Bob, a round-headed stick figure in a BOB t-shirt, waving." loading="lazy">
+      <figcaption><b>Bob</b> Comes from the KerML/SysML Testing Laboratory. Writes the first draft of every model, usually a little too fast, which is how we learn.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/alice.png" alt="Alice, a stick figure with goggles and a ponytail, hand on hip." loading="lazy">
+      <figcaption><b>Alice</b> Bob's mechanical engineer. Her workshop is Stop 4, where the swamp cooler gets built from structures and features.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/polly.png" alt="Keeper Polly, a parrot in a keeper's cap with a K and S phrasebook." loading="lazy">
+      <figcaption><b>Keeper Polly</b> Keeps Phrasebook Light. Speaks KerML and SysML v2, and holds the key to the Language Workshop at Stop 18.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/picklebot.png" alt="PickleBot, a robot on treads holding two pickleball paddles." loading="lazy">
+      <figcaption><b>PickleBot</b> The team mascot. Programmable, reconfigurable, and always holding a paddle.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/mister_anything.png" alt="Mister Anything." loading="lazy">
+      <figcaption><b>Mister Anything</b> Started out in the way and turned into a guide at Stop 2. Every type in KerML is a kind of him, so he knows how they all fit.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/cast/baron.png" alt="Baron Heronimus, a tall heron in a top hat and monocle." loading="lazy">
+      <figcaption><b>Baron Heronimus</b> A frog-eating heron who wants the golden tablet for himself. Technically a dinosaur. He has the feathers to prove it.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="route">
+  <h2>The route</h2>
+  <p class="section-lede">Each stop has its own folder of models. Open one, or download the whole set above.</p>
+  <ol class="stops" id="stops">
+    <li><noscript>Turn on JavaScript to see the list, or browse the <a href="https://github.com/turbogeek/KerMLColoringBook/tree/main/models">models folder</a>.</noscript></li>
+  </ol>
+</section>
+
+<section id="check">
+  <h2>Check a model yourself</h2>
+  <div class="two">
+    <div>
+      <p>Every model in the book was checked by two tools before it went on a page:</p>
+      <ul>
+        <li>the <a href="https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation">SysML v2 Pilot Implementation</a>, the reference tool for KerML and SysML v2;</li>
+        <li><a href="https://github.com/turbogeek/sysmlv2-validator">sysmlv2-validator</a>, a command-line checker with plain-language messages.</li>
+      </ul>
+      <p>Change a model, break it on purpose, and see what each tool says. That is what the pages ask you to do.</p>
+    </div>
+    <figure class="comic">
+      <img src="img/comic-my-own-words.jpg" alt="Comic strip from Stop 18: Bob tries a keyword of his own, #lunch, and the validator says it is not found until he gives it a meaning." loading="lazy">
+      <figcaption>From the comic strip at Stop 18, <i>A Model Universe</i> by D. Brookshier and N. Banana.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="next">
+  <h2>After the last stop</h2>
+  <p>The tablet goes on to SysML v2. The story continues in <i>A Model Universe</i>, which builds on every KerML card you color here.</p>
+</section>
+
+<footer>
+  <img src="img/cast/team.png" alt="The whole crew in a line: the Colonel, Loretta, Bob, Alice, Polly, PickleBot and the Baron." loading="lazy">
+  <p>The KerML Coloring Book by Daniel Brookshier · <a href="https://www.linkedin.com/in/danielbrookshier">linkedin.com/in/danielbrookshier</a></p>
+  <p class="small">Models are MIT licensed (see LICENSE). Spec quotes in the book are from Kernel Modeling Language (KerML) Version 1.1 Beta 2. KerML, SysML, UML and OMG are trademarks of EDM Association (EDMA). This site is not published or endorsed by EDMA.</p>
+</footer>
+</div>
+<script src="stops.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+[
+ {
+  "stop": 1,
+  "title": "Call-up papers",
+  "folder": "models/stop-01-call-up-papers",
+  "files": [
+   "CallUpPapers.kerml",
+   "K1Examples.kerml",
+   "K1GrandmasDentures.kerml",
+   "K1Namespaces.kerml"
+  ]
+ },
+ {
+  "stop": 2,
+  "title": "The Colon family checkpoint",
+  "folder": "models/stop-02-the-colon-family-checkpoint",
+  "files": [
+   "BobsPapers.kerml",
+   "ColonReunion.kerml",
+   "K2Examples.kerml"
+  ]
+ },
+ {
+  "stop": 3,
+  "title": "The Census Office",
+  "folder": "models/stop-03-the-census-office",
+  "files": [
+   "BaronsCensus.kerml",
+   "K3Examples.kerml",
+   "SwampCensus.kerml"
+  ]
+ },
+ {
+  "stop": 4,
+  "title": "Alice's Workshop",
+  "folder": "models/stop-04-alices-workshop",
+  "files": [
+   "AliceDraft.kerml",
+   "GrandmasDresser.kerml",
+   "K4Examples.kerml",
+   "K4Words.kerml",
+   "SwampCooler.kerml"
+  ]
+ },
+ {
+  "stop": 5,
+  "title": "The River of Time",
+  "folder": "models/stop-05-the-river-of-time",
+  "files": [
+   "BobsSalami.kerml",
+   "BobsSwampDraft.kerml",
+   "K5Examples.kerml",
+   "K5Words.kerml",
+   "SwampNight.kerml"
+  ]
+ },
+ {
+  "stop": 6,
+  "title": "Grandma Edsel's Kitchen",
+  "folder": "models/stop-06-grandma-edsels-kitchen",
+  "files": [
+   "BobsSoupDraft.kerml",
+   "GrandmasCornbread.kerml",
+   "K6Examples.kerml",
+   "K6Words.kerml",
+   "SwampSoup.kerml"
+  ]
+ },
+ {
+  "stop": 7,
+  "title": "The Snack Bar",
+  "folder": "models/stop-07-the-snack-bar",
+  "files": [
+   "BobsSnackDraft.kerml",
+   "K7Examples.kerml",
+   "K7Words.kerml",
+   "SnackBar.kerml"
+  ]
+ },
+ {
+  "stop": 8,
+  "title": "The Playground",
+  "folder": "models/stop-08-the-playground",
+  "files": [
+   "BobsJumpRope.kerml",
+   "JumpRope.kerml",
+   "K8Examples.kerml",
+   "K8Words.kerml"
+  ]
+ },
+ {
+  "stop": 9,
+  "title": "The Apartments",
+  "folder": "models/stop-09-the-apartments",
+  "files": [
+   "BobsMailroom.kerml",
+   "K9Examples.kerml",
+   "K9Words.kerml",
+   "NamespaceTown.kerml"
+  ]
+ },
+ {
+  "stop": 10,
+  "title": "The Costume Hall",
+  "folder": "models/stop-10-the-costume-hall",
+  "files": [
+   "BobsCostumeList.kerml",
+   "CostumeHall.kerml",
+   "K10Examples.kerml",
+   "K10Words.kerml"
+  ]
+ },
+ {
+  "stop": 11,
+  "title": "Base Island",
+  "folder": "models/stop-11-base-island",
+  "files": [
+   "BaseIsland.kerml",
+   "BobsFerryLog.kerml",
+   "K11Examples.kerml",
+   "K11Words.kerml"
+  ]
+ },
+ {
+  "stop": 12,
+  "title": "Transfer Harbor",
+  "folder": "models/stop-12-transfer-harbor",
+  "files": [
+   "BobsCargo.kerml",
+   "K12Examples.kerml",
+   "K12Words.kerml",
+   "TransferHarbor.kerml"
+  ]
+ },
+ {
+  "stop": 13,
+  "title": "Clock Tower Isle",
+  "folder": "models/stop-13-clock-tower-isle",
+  "files": [
+   "BobsClocks.kerml",
+   "ClockTower.kerml",
+   "K13Examples.kerml",
+   "K13Words.kerml"
+  ]
+ },
+ {
+  "stop": 14,
+  "title": "Data Reef",
+  "folder": "models/stop-14-data-reef",
+  "files": [
+   "BobsReef.kerml",
+   "DataReef.kerml",
+   "K14Examples.kerml",
+   "K14Words.kerml"
+  ]
+ },
+ {
+  "stop": 15,
+  "title": "Calculator Cay",
+  "folder": "models/stop-15-calculator-cay",
+  "files": [
+   "BobsCalculator.kerml",
+   "CalculatorCay.kerml",
+   "K15Examples.kerml",
+   "K15Words.kerml"
+  ]
+ },
+ {
+  "stop": 16,
+  "title": "Sequence Shoals",
+  "folder": "models/stop-16-sequence-shoals",
+  "files": [
+   "BobsShoals.kerml",
+   "K16Examples.kerml",
+   "K16Words.kerml",
+   "SequenceShoals.kerml"
+  ]
+ },
+ {
+  "stop": 17,
+  "title": "Phrasebook Light",
+  "folder": "models/stop-17-phrasebook-light",
+  "files": [
+   "K17Examples.kerml",
+   "K17Examples.sysml",
+   "K17Words.kerml",
+   "K17Words.sysml",
+   "PhrasebookLight.kerml",
+   "PhrasebookLight.sysml"
+  ]
+ },
+ {
+  "stop": 18,
+  "title": "The Language Workshop",
+  "folder": "models/stop-18-the-language-workshop",
+  "files": [
+   "K18Examples.kerml",
+   "K18Lunch.kerml",
+   "K18Recipe.kerml",
+   "K18Snack.kerml",
+   "K18Words.kerml",
+   "MiniIDL.kerml",
+   "MiniStates.kerml",
+   "MiniSysML.kerml",
+   "QuestML.kerml"
+  ]
+ }
+]
