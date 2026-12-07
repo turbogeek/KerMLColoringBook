@@ -1,0 +1,78 @@
+:root {
+  --ink: #161616;
+  --paper: #fffdf7;
+  --soft: #f3efe2;
+  --gold: #c9a227;
+  --gold-ink: #6b5410;
+  --muted: #4a4a4a;
+  --max: 1080px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --ink: #f2efe6; --paper: #1b1a17; --soft: #26241f; --gold: #d9b43a; --gold-ink: #f0d77d; --muted: #c9c4b6; }
+  :root:not([data-theme="light"]) img:not(.keep) { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+  :root:not([data-theme="light"]) .comic img { filter: none; }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "EB Garamond", Garamond, Georgia, serif; line-height: 1.5;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+code { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 0.85em; }
+.small { font-size: 0.85rem; color: var(--muted); }
+
+/* the book's vine border, drawn with two rules and a dotted chain */
+.vine {
+  max-width: var(--max); margin: 24px auto; padding: 32px 40px;
+  border: 3px solid var(--ink); outline: 2px dotted var(--ink); outline-offset: -12px;
+  background: var(--paper);
+}
+@media (max-width: 640px) { .vine { margin: 0; padding: 24px 16px; border-width: 0; outline: none; } }
+
+.hero { display: grid; grid-template-columns: 1fr 380px; gap: 40px; align-items: center; padding-bottom: 24px; border-bottom: 3px double var(--ink); }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } .cover { justify-self: center; max-width: 80%; } }
+.kicker { letter-spacing: 0.28em; text-transform: uppercase; font-size: 0.8rem; margin: 0; }
+h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); line-height: 1.02; margin: 10px 0 16px; }
+h2 { font-size: 2rem; margin: 48px 0 6px; }
+.lede { font-size: 1.15rem; max-width: 36em; }
+.section-lede { font-style: italic; color: var(--muted); margin-top: 0; }
+.cast img, footer img, .cover { mix-blend-mode: multiply; }
+.cover { width: 100%; height: auto; border: 2px solid var(--ink); box-shadow: 8px 8px 0 var(--soft); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; }
+.button {
+  display: inline-block; padding: 12px 20px; border: 2px solid var(--ink); border-radius: 10px;
+  background: var(--gold); color: #161616; font-weight: 700; text-decoration: none;
+}
+.button:hover { box-shadow: 4px 4px 0 var(--ink); transform: translate(-2px, -2px); }
+.button.ghost { background: transparent; color: var(--ink); }
+.button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.cast figure { margin: 0; border: 2px solid var(--ink); border-radius: 14px; padding: 14px 16px 18px; background: var(--paper); }
+.cast img { display: block; width: 100%; max-width: 200px; height: 220px; object-fit: contain; margin: 0 auto 10px; }
+.cast figcaption { font-size: 0.95rem; }
+.cast figcaption b { display: block; font-size: 1.2rem; margin-bottom: 2px; }
+
+.stops { list-style: none; padding: 0; margin: 0; columns: 2 360px; column-gap: 32px; }
+.stops li { break-inside: avoid; padding: 10px 0 12px; border-bottom: 1px dashed var(--ink); }
+.stop-title { font-weight: 700; font-size: 1.1rem; }
+.files { display: block; font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 0.72rem; line-height: 1.8; color: var(--muted); }
+.files a { margin-right: 10px; white-space: nowrap; }
+
+.two { display: grid; grid-template-columns: 1fr 1.3fr; gap: 32px; align-items: start; }
+@media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
+.comic { margin: 0; }
+.comic img { width: 100%; height: auto; border: 2px solid var(--ink); }
+.comic figcaption { font-size: 0.85rem; color: var(--muted); }
+
+footer { margin-top: 56px; padding-top: 16px; border-top: 3px double var(--ink); text-align: center; }
+footer img { width: 100%; height: auto; max-width: 900px; }
+@media (max-width: 560px) {
+  .cast { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .cast figure { padding: 10px; }
+  .cast img { height: 140px; }
+  .cast figcaption { font-size: 0.85rem; }
+}
