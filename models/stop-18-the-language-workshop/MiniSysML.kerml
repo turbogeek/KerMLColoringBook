@@ -4,7 +4,7 @@ package MiniSysML {
 
     // the meaning: library types (SysML: Parts, Actions)
     abstract struct Part;
-    abstract composite feature parts : Part [0..*] nonunique;
+    abstract feature parts : Part [0..*] nonunique;
     abstract behavior Action;
     abstract step actions : Action [0..*] nonunique;
 
