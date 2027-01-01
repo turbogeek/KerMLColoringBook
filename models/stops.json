@@ -117,6 +117,8 @@
   "files": [
    "BaseIsland.kerml",
    "BobsFerryLog.kerml",
+   "BobsGarage.kerml",
+   "DockOntology.kerml",
    "K11Examples.kerml",
    "K11Words.kerml"
   ]
